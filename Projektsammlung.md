@@ -1,3 +1,6 @@
+### Transceiver-Projekte
+- [PE1JPD 23cm NBFM transceiver](http://www.pe1jpd.nl/index.php/23cm_nbfm/) (und mehr auf seiner Seite)
+
 ### Transverter-Projekte
 
 - John's homebrew pages
@@ -8,9 +11,13 @@
 - [YU3UMV: Microstrip Transverters for 23 and 13cm](http://www.unixservice.com.au/hamradio/microwave/23cm/YU3UMVxvrtr.pdf)
 - [DB9NT (Kuhne): 23cm Transverter](http://www.radiomanual.info/schemi/ACC_transverter/DB6NT_Transv-23cm_1992-04_art.pdf)
 - [OE9PMJ Converter (old school)](http://www.radiomanual.info/schemi/ACC_transverter/OE9PMJ_1296MHz_transverter_user.pdf)
+- [PE1JPD 23cm Transverter](http://www.pe1jpd.nl/index.php/23cm-transverter/)
 
 ### Mischer (aktiv/passiv)
 - [Minicircuit Mixers](https://www.minicircuits.com/WebStore/Mixers.html)
 - [MAX268x](https://www.mouser.ch/datasheet/2/256/MAX2680-MAX2682-1515536.pdf)
 - [AD8347](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8347.pdf)
 
+### RF Switch
+- [VHF/UHF PIN Diode RF Switch](https://www.electroschematics.com/pin-diode-rf-switch/)
+- [AN10173 PIN Diode RF Switch](https://www.nxp.com/docs/en/application-note/AN10173.pdf)
