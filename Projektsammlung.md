@@ -1,5 +1,6 @@
 ### Transceiver-Projekte
 - [PE1JPD 23cm NBFM transceiver](http://www.pe1jpd.nl/index.php/23cm_nbfm/) (und mehr auf seiner Seite)
+  - [Bau-Bericht, Messungen, Inbetriebnahme, Schaltpläne](http://www.mdtweb.de/index.php/projekte/nachrichtentechnik/nachrichtengeraete/23-cm-fm-transceiver/teil-i-23-cm-fm-transceiver)
 
 ### Transverter-Projekte
 
